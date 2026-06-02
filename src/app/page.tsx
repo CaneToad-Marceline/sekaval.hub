@@ -48,6 +48,11 @@ export default function Home() {
 
         {/* Bottom bar */}
         <div className="flex justify-between items-end relative z-10 text-xs md:text-sm tracking-widest text-neutral-400 leading-relaxed">
+          <div>
+            FEBRUARY<br />
+            2025<br />
+            (UPDATED)
+          </div>
           <div className="text-right">
             SOCIAL MEDIA<br />
             CREATIVE AGENCY
